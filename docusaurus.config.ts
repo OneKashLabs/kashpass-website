@@ -7,7 +7,7 @@ const ORG = {'@type': 'Organization', '@id': 'https://onekash.org/#org', name: '
 const config: Config = {
   title: 'KashPass',
   tagline: 'Companion for your KeePass vaults with secure access and no internet',
-  favicon: 'img/favicon.png',
+  favicon: 'img/favicon-192.png',
   future: {v4: true},
   url: 'https://kashpass.onekash.org',
   baseUrl: '/',
@@ -18,6 +18,7 @@ const config: Config = {
   onBrokenLinks: 'throw',
   i18n: {defaultLocale: 'en', locales: ['en']},
   headTags: [
+    {tagName: 'link', attributes: {rel: 'icon', type: 'image/png', sizes: '32x32', href: '/img/favicon.png'}},
     {tagName: 'link', attributes: {rel: 'apple-touch-icon', href: '/img/logo.png'}},
     {tagName: 'meta', attributes: {name: 'theme-color', content: '#0d1440'}},
     {
