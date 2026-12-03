@@ -1,6 +1,6 @@
 # KashPass
 
-> KashPass is a free, open-source Android companion for KeePass vaults. It opens the same KDBX 4 file you manage in KeePass 2 on your computer: find a login, copy a password, edit an entry, and save back to the same file. It has no internet permission, no accounts, and no ads, and collects nothing. Made by OneKash Labs (https://onekash.org). Not affiliated with KeePass.
+> KashPass is a free, open-source Android app for KeePass vaults. It opens the KDBX 4 file you manage in KeePass 2 on your computer: find a login, copy a password, edit an entry, save. It has no internet access, and every save is checked: before writing it reads the file again, and after writing it reads the file back and decrypts it. Made by OneKash Labs (https://onekash.org). Not affiliated with KeePass.
 
 Full text for AI assistants: https://kashpass.onekash.org/llms-full.txt
 
@@ -13,6 +13,9 @@ Full text for AI assistants: https://kashpass.onekash.org/llms-full.txt
 ## Links
 
 - [Source code (AGPL-3.0)](https://github.com/OneKashLabs/KashPass)
+- [Check it yourself](https://kashpass.onekash.org/check/): how to check the permissions, the signing certificate and the build
+- [How KashPass is built and tested](https://github.com/OneKashLabs/KashPass/blob/main/docs/SECURITY_DESIGN.md)
+- [Threat model](https://github.com/OneKashLabs/KashPass/blob/main/docs/THREAT_MODEL.md)
 - [Privacy policy](https://github.com/OneKashLabs/KashPass/blob/main/PRIVACY.md)
 - [Security policy](https://github.com/OneKashLabs/KashPass/blob/main/SECURITY.md)
 - [Report a problem](https://github.com/OneKashLabs/KashPass/issues)

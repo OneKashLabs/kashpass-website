@@ -9,11 +9,11 @@ const PLAY = 'https://play.google.com/store/apps/details?id=org.onekash.kashpass
 
 export default function Beta(): ReactNode {
   return (
-    <Layout title="Join the beta" description="Get KashPass from Google Play before it goes public: join the tester group, opt in, and install. Testers stay opted in for 14 days.">
+    <Layout title="Join the Google Play beta" description="Get KashPass from Google Play before it’s open to everyone there: join the tester group, opt in and install. Stay opted in for 14 days.">
       <header className="kp-pagehead">
         <div className="container">
           <Heading as="h1">Join the beta</Heading>
-          <p>Get KashPass from Google Play before it goes public. Use the same Google account for each step.</p>
+          <p>Get KashPass from Google Play before it’s open to everyone there. Use the same Google account for each step.</p>
         </div>
       </header>
       <main className="kp-section">
@@ -42,7 +42,7 @@ export default function Beta(): ReactNode {
           <div className="kp-notes">
             <Heading as="h2">Stay for 14 days</Heading>
             <p>
-              Google needs testers opted in for 14 days in a row before KashPass can go public.
+              Google needs testers opted in for 14 days in a row before KashPass can open to everyone on Google Play.
             </p>
             <Heading as="h2">Found a problem?</Heading>
             <p>

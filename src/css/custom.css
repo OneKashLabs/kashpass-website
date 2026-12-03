@@ -114,6 +114,11 @@ h1, h2, h3 { letter-spacing: -0.02em; line-height: 1.08; }
 .kp-hero__front { width: 255px; position: relative; z-index: 1; }
 .kp-hero__kash { position: absolute; z-index: 2; left: -8px; bottom: -14px; width: 118px; height: auto; pointer-events: none; }
 
+/* Text beside one phone. */
+.kp-split { display: grid; grid-template-columns: minmax(0, 1fr) 252px; gap: 4rem; align-items: center; }
+.kp-split .kp-steps { margin-bottom: 0; }
+.kp-split .kp-phone { margin: 0; }
+
 /* Phone frame, as on the KashCal site. */
 .kp-phone {
   position: relative;
@@ -147,6 +152,7 @@ h1, h2, h3 { letter-spacing: -0.02em; line-height: 1.08; }
 
 /* Three phones with captions */
 .kp-shots { display: grid; grid-template-columns: repeat(3, 1fr); gap: 2rem; }
+.kp-shots--two { grid-template-columns: repeat(2, minmax(0, 20rem)); justify-content: center; }
 .kp-shot { margin: 0; text-align: center; }
 .kp-shot h3 { font-size: 1.1rem; margin: 0 0 0.25rem; }
 .kp-shot p { margin: 0 auto; font-size: 0.95rem; color: var(--ifm-color-emphasis-700); max-width: 18rem; }
@@ -223,6 +229,8 @@ a:focus-visible, button:focus-visible, .navbar__link:focus-visible, .footer__lin
   .kp-hero__art { justify-content: center; }
   .kp-shots { grid-template-columns: 1fr; gap: 2.5rem; }
   .kp-tiles, .kp-get, .kp-flow { grid-template-columns: 1fr; }
+  .kp-split { grid-template-columns: minmax(0, 1fr); gap: 2.5rem; }
+  .kp-split .kp-phone { margin: 0 auto; }
 }
 @media (max-width: 600px) {
   .kp-section { padding: 3.5rem 0; }
