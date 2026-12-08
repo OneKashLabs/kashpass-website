@@ -64,9 +64,12 @@ Each release lists the APK's SHA-256. The signing certificate SHA-256 of GitHub 
 
 GNU Affero General Public License v3.0 or later. The KashPass name and icon are trademarks of OneKash Labs.
 
-## Other OneKash Labs apps
+## Other OneKash Labs projects
 
 - KashCal (https://kashcal.onekash.org): all your calendars in one private Android app.
 - KashCake (https://kashcake.onekash.org): birthday and anniversary reminders from your contacts on Android.
+- Kashmos (https://kashmos.com): Kash settles small decisions by reading the real night sky; free sky data under CC BY.
+- Kash Sightings (https://kash.onekash.org): every Kash drawing, numbered, dated, and placed in the sky of its day.
 - iCloud Calendar MCP (https://mcp.onekash.org): connect AI to your iCloud Calendar.
-- OneKash Labs (https://onekash.org): the lab behind these apps.
+- devloop (https://devloop.onekash.org): a test-driven development loop for Claude Code and Codex.
+- OneKash Labs (https://onekash.org): the lab behind these projects.
