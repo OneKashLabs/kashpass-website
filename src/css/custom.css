@@ -29,7 +29,7 @@
   --ifm-heading-font-family: 'Bricolage Grotesque Variable', 'Figtree Variable', system-ui, sans-serif;
   --ifm-font-family-monospace: ui-monospace, 'SFMono-Regular', Menlo, monospace;
   --ifm-heading-font-weight: 700;
-  --ifm-navbar-background-color: rgba(251, 251, 252, 0.85);
+  --ifm-navbar-background-color: rgba(251, 251, 252, 1);
   --ifm-navbar-shadow: inset 0 -1px 0 var(--kp-line);
 }
 
@@ -50,17 +50,13 @@
   --ifm-background-color: var(--kp-paper);
   --ifm-background-surface-color: #121731;
   --ifm-font-color-base: #e3e6ef;
-  --ifm-navbar-background-color: rgba(10, 13, 30, 0.85);
+  --ifm-navbar-background-color: rgba(10, 13, 30, 1);
 }
 
 html { scroll-behavior: smooth; }
 body { -webkit-font-smoothing: antialiased; text-rendering: optimizeLegibility; }
 h1, h2, h3 { letter-spacing: -0.02em; line-height: 1.08; }
 
-/* The blur would clip the mobile sidebar to the bar's height, so it is desktop only. */
-@media (min-width: 997px) {
-  .navbar { backdrop-filter: saturate(160%) blur(12px); }
-}
 .navbar__title { font-family: var(--ifm-heading-font-family); font-weight: 700; letter-spacing: -0.01em; font-size: 1.25rem; }
 
 /* Sections */
@@ -171,7 +167,8 @@ h1, h2, h3 { letter-spacing: -0.02em; line-height: 1.08; }
 .kp-get__item p { margin: 0; color: var(--ifm-color-emphasis-800); }
 .kp-get__item a { font-weight: 600; margin-top: auto; padding-top: 0.4rem; }
 .kp-cert { margin-top: 1.5rem; font-size: 0.9rem; color: var(--ifm-color-emphasis-700); }
-.kp-cert code { font-size: 0.8rem; word-break: break-all; }
+/* The hash gets its own line, so it never starts with a stray letter at the end of the sentence. */
+.kp-cert code { display: block; width: fit-content; max-width: 100%; margin: 0.3rem 0; font-size: 0.8rem; word-break: break-all; }
 .kp-requires { margin-top: 0.4rem; font-size: 0.95rem; color: var(--ifm-color-emphasis-700); }
 
 /* Beta page */

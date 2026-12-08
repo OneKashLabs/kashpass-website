@@ -228,8 +228,10 @@ function Get(): ReactNode {
           </div>
         </div>
         <p className="kp-cert">
-          Signing certificate SHA-256 of the GitHub APK: <code>{CERT}</code>. Google Play installs carry
-          Google Play’s certificate, so switching between the two means uninstalling first.
+          Signing certificate SHA-256 of the GitHub APK:
+          <code>{CERT}</code>
+          Google Play installs carry Google Play’s certificate, so switching between the two means uninstalling
+          first.
         </p>
         <p className="kp-requires">
           Requires Android 12 or later and a KDBX 4 vault. KeePass 2.57 and later always save KDBX 4.
