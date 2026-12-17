@@ -49,7 +49,7 @@ function Hero(): ReactNode {
           </p>
           <div className="kp-hero__cta">
             <Link className="kp-btn kp-btn--gold" to="/beta/">
-              Join the beta
+              Join the Google Play beta
             </Link>
             <Link className="kp-btn kp-btn--line" href={RELEASES}>
               Download the APK
@@ -219,7 +219,7 @@ function Get(): ReactNode {
           <div className="kp-get__item">
             <Heading as="h3">Google Play (beta)</Heading>
             <p>Join the test group, opt in, then install from Play.</p>
-            <Link to="/beta/">Join the beta</Link>
+            <Link to="/beta/">Join the Google Play beta</Link>
           </div>
           <div className="kp-get__item">
             <Heading as="h3">GitHub</Heading>

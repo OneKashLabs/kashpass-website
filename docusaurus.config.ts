@@ -91,7 +91,7 @@ const config: Config = {
       items: [
         // The home page is not this link's page, so it never shows as the current one.
         {to: '/#get', label: 'Get KashPass', position: 'left', activeBaseRegex: '^$'},
-        {to: '/beta/', label: 'Join the beta', position: 'left'},
+        {to: '/beta/', label: 'Join the Google Play beta', position: 'left'},
         {to: '/check/', label: 'Check it yourself', position: 'left'},
         {href: 'https://onekash.org/donate/', label: 'Support our work', position: 'right'},
         {href: 'https://github.com/OneKashLabs/KashPass', label: 'Source', position: 'right'},
@@ -103,7 +103,7 @@ const config: Config = {
         {
           items: [
             {label: 'Get KashPass', to: '/#get'},
-            {label: 'Join the beta', to: '/beta/'},
+            {label: 'Join the Google Play beta', to: '/beta/'},
             {label: 'Check it yourself', to: '/check/'},
             {label: 'Privacy', href: 'https://github.com/OneKashLabs/KashPass/blob/main/PRIVACY.md'},
             {label: 'Security', href: 'https://github.com/OneKashLabs/KashPass/blob/main/SECURITY.md'},

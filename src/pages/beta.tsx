@@ -12,7 +12,7 @@ export default function Beta(): ReactNode {
     <Layout title="Join the Google Play beta" description="Get KashPass from Google Play before it’s open to everyone there: join the tester group, opt in and install. Stay opted in for 14 days.">
       <header className="kp-pagehead">
         <div className="container">
-          <Heading as="h1">Join the beta</Heading>
+          <Heading as="h1">Join the Google Play beta</Heading>
           <p>Get KashPass from Google Play before it’s open to everyone there. Use the same Google account for each step.</p>
         </div>
       </header>
