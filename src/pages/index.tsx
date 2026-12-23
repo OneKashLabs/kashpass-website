@@ -20,8 +20,8 @@ const SHOTS: Shot[] = [
   {
     img: '/img/app/entry_sheet.webp',
     alt: 'An entry with a one-time code, its countdown and copy buttons',
-    title: 'Copy passwords and one-time codes',
-    caption: 'Codes stay hidden until you tap the eye. The clipboard clears after 30 seconds.',
+    title: 'Copy',
+    caption: 'Passwords, one-time codes and any other field. The copy clears after 30 seconds.',
   },
   {
     img: '/img/app/menu.webp',
@@ -30,22 +30,76 @@ const SHOTS: Shot[] = [
     caption: 'Every group in one menu, with One-time codes and Expired.',
   },
   {
-    img: '/img/app/generate.webp',
-    alt: 'The editor with a password of four words and the generator options open',
-    title: 'Generate passwords',
-    caption: 'From words or random characters.',
+    img: '/img/app/setup_code.webp',
+    alt: 'The editor with Two-step verification on: Scan QR code, Choose image and Enter key',
+    title: 'Set up one-time codes',
+    caption: 'Scan the QR code, choose an image or type the key.',
   },
   {
-    img: '/img/app/tags.webp',
-    alt: 'The editor with two tags on an entry and a list of the vault’s other tags',
-    title: 'Edit and tag',
-    caption: 'Add tags, move an entry to another group or make a new one.',
+    img: '/img/app/codes.webp',
+    alt: 'The three entries that have a one-time code',
+    title: 'List your one-time codes',
+    caption: 'Codes stay hidden until you tap the eye.',
   },
   {
     img: '/img/app/previous.webp',
     alt: 'An entry with its two previous passwords and the dates they were replaced',
     title: 'Previous passwords',
-    caption: 'Look up an old password in the entry’s history.',
+    caption: 'Each stays hidden until you tap its eye.',
+  },
+  {
+    img: '/img/app/generate.webp',
+    alt: 'The editor with a password of four words and the generator options open',
+    title: 'Generate from words',
+    caption: '3 to 10 words, with capitals and a number.',
+  },
+  {
+    img: '/img/app/characters.webp',
+    alt: 'The editor with a password of 20 random characters and the generator options open',
+    title: 'Or from characters',
+    caption: '8 to 64 characters, without look-alikes if you choose.',
+  },
+  {
+    img: '/img/app/tags.webp',
+    alt: 'The editor with two tags on an entry and a list of the vault’s other tags',
+    title: 'Tag entries',
+    caption: 'Pick a tag from your vault or make a new one.',
+  },
+  {
+    img: '/img/app/move.webp',
+    alt: 'The editor’s group list, with New group at the end',
+    title: 'Move entries',
+    caption: 'Pick another group or make a new one.',
+  },
+  {
+    img: '/img/app/conflict.webp',
+    alt: 'Not saved: the vault changed since you opened it. Save as copy, Reload and lose my edits, or Keep editing',
+    title: 'Keep both changes',
+    caption: 'If the file changed on your computer, KashPass doesn’t overwrite it.',
+  },
+  {
+    img: '/img/app/unlock_fingerprint.webp',
+    alt: 'The lock screen with Unlock with fingerprint and Use password',
+    title: 'Unlock with your fingerprint',
+    caption: 'Off until you turn it on.',
+  },
+  {
+    img: '/img/app/dark.webp',
+    alt: 'The entry list in the dark theme',
+    title: 'Dark theme',
+    caption: 'Follows your phone’s setting.',
+  },
+  {
+    img: '/img/app/settings.webp',
+    alt: 'Settings: Lock vault, Biometric unlock, Vault backups, Open another vault and About KashPass',
+    title: 'Settings',
+    caption: 'Lock, biometric unlock and backups.',
+  },
+  {
+    img: '/img/app/about.webp',
+    alt: 'About KashPass, with links to the source code, the issue tracker and the donate page',
+    title: 'Open source',
+    caption: 'Read the code or report a problem.',
   },
 ];
 
@@ -194,7 +248,7 @@ function Shots(): ReactNode {
     <section className="kp-section kp-section--mist">
       <div className="container">
         <Heading as="h2" className="kp-heading">
-          Find, copy and edit.
+          What it does.
         </Heading>
         <div className="kp-shots">
           {SHOTS.map((s) => (
