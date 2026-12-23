@@ -96,13 +96,13 @@ diff -r release built && echo same`}
             KeePass 2 on a Windows PC also opens KashPass’s save of each test vault, adds an entry and saves
             it, and KashPass must open the result. The scripts that run KeePass 2 aren’t published, so
             you can’t rerun these tests; <Link href={DESIGN}>How KashPass is built and tested</Link> describes
-            them. You can also open a file KashPass saved in KeePass 2 yourself.
+            them. You can also save a vault in KashPass and open it in KeePass 2.
           </p>
 
           <Heading as="h2">Its own KDBX and crypto code</Heading>
           <p>
-            KashPass reads and writes KDBX with its own code. AES, SHA-256, SHA-512, compression and random
-            numbers come from Android. The primitives KashPass implements are tested against published test vectors (RFCs,
+            KashPass reads and writes KDBX with its own code. AES, SHA-1, SHA-256, SHA-512, compression
+            and random numbers come from Android. The primitives KashPass implements are tested against published test vectors (RFCs,
             eSTREAM, the Argon2 reference implementation) and against vaults KeePass 2 wrote. <Link href={DESIGN}>The security design</Link>{' '}
             says why the code is its own and lists each test.
           </p>

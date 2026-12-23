@@ -1,6 +1,6 @@
 # KashPass
 
-> KashPass is a free, open-source Android app for KeePass vaults. It opens the KDBX 4 file you manage in KeePass 2 on your computer: find a login, copy a password, edit an entry, save. It has no internet access, and every save is checked. Made by OneKash Labs (https://onekash.org). Not affiliated with KeePass.
+> KashPass is a free, open-source Android app for KeePass vaults. It opens the KDBX 4 file you manage in KeePass 2 on your computer, so you can search, copy and edit entries and save to the same file. It has no internet access, and every save is checked. Made by OneKash Labs (https://onekash.org). Not affiliated with KeePass.
 
 Website: https://kashpass.onekash.org
 Source: https://github.com/OneKashLabs/KashPass
@@ -52,7 +52,12 @@ https://kashpass.onekash.org/check/ shows how to check the permissions, the sign
 
 ## What it doesn't do
 
-No autofill, sync servers, vault creation, KDBX 3, opening attachments, HOTP or Steam codes. Create vaults in KeePass 2.
+- Autofill.
+- Sync with WebDAV or other servers. KashPass has no internet access.
+- Create vaults. Use KeePass 2 for that.
+- Open KDBX 3 vaults.
+- Open attachments. They are kept when you save.
+- Counter-based (HOTP) and Steam codes.
 
 ## Requirements
 

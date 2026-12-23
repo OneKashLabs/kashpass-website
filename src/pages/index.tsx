@@ -15,7 +15,7 @@ const SHOTS: Shot[] = [
     img: '/img/app/search.webp',
     alt: 'Search results for "bank", with the match highlighted in each entry',
     title: 'Search',
-    caption: 'Titles, user names, groups, URLs, notes, tags and custom fields. Never passwords.',
+    caption: 'Titles, user names, groups, URLs, notes, tags and custom fields. Passwords aren’t searched.',
   },
   {
     img: '/img/app/entry_sheet.webp',
@@ -271,7 +271,7 @@ function Tiles(): ReactNode {
     <section className="kp-section">
       <div className="container">
         <Heading as="h2" className="kp-heading">
-          Locked down by default.
+          Unlocking and screen security.
         </Heading>
         <div className="kp-tiles">
           {TILES.map((t) => (
