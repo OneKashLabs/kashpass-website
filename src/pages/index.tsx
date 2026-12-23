@@ -19,9 +19,33 @@ const SHOTS: Shot[] = [
   },
   {
     img: '/img/app/entry_sheet.webp',
-    alt: 'An entry with copy buttons beside user name, password and URL',
-    title: 'Copy',
-    caption: 'The clipboard clears after 30 seconds.',
+    alt: 'An entry with a one-time code, its countdown and copy buttons',
+    title: 'Copy passwords and one-time codes',
+    caption: 'Codes stay hidden until you tap the eye. The clipboard clears after 30 seconds.',
+  },
+  {
+    img: '/img/app/menu.webp',
+    alt: 'The menu in the title: All entries, One-time codes, Expired and the groups, each with its number of entries',
+    title: 'Browse groups',
+    caption: 'Every group in one menu, with One-time codes and Expired.',
+  },
+  {
+    img: '/img/app/generate.webp',
+    alt: 'The editor with a password of four words and the generator options open',
+    title: 'Generate passwords',
+    caption: 'From words or random characters.',
+  },
+  {
+    img: '/img/app/tags.webp',
+    alt: 'The editor with two tags on an entry and a list of the vault’s other tags',
+    title: 'Edit and tag',
+    caption: 'Add tags, move an entry to another group or make a new one.',
+  },
+  {
+    img: '/img/app/previous.webp',
+    alt: 'An entry with its two previous passwords and the dates they were replaced',
+    title: 'Previous passwords',
+    caption: 'Look up an old password in the entry’s history.',
   },
 ];
 
@@ -64,7 +88,7 @@ function Hero(): ReactNode {
           <div className="kp-phone kp-hero__front">
             <img
               src={useBaseUrl('/img/app/browse_list.webp')}
-              alt="KashPass entry list, sorted A to Z with group filters"
+              alt="KashPass entry list, sorted A to Z, with search at the bottom"
               fetchPriority="high"
               width={600}
               height={1333}
@@ -170,9 +194,9 @@ function Shots(): ReactNode {
     <section className="kp-section kp-section--mist">
       <div className="container">
         <Heading as="h2" className="kp-heading">
-          Find a login and copy it.
+          Find, copy and edit.
         </Heading>
-        <div className="kp-shots kp-shots--two">
+        <div className="kp-shots">
           {SHOTS.map((s) => (
             <figure className="kp-shot" key={s.img}>
               <div className="kp-phone">

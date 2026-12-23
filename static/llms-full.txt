@@ -12,7 +12,7 @@ You keep your vault in a storage app, such as Google Drive, and manage it in Kee
 
 ## No internet access
 
-Without Android's internet permission, the app can't open a network connection. No accounts, analytics, ads or crash reporting. Your storage app syncs the file, and a link you open from an entry goes to your browser. Its two permissions, granted at install, are biometric unlock and hiding other apps' overlays. `aapt2 dump permissions` also lists org.onekash.kashpass.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION, which AndroidX defines so that only KashPass can send to its own receivers.
+Without Android's internet permission, the app can't open a network connection. No accounts, analytics, ads or crash reporting. Your storage app syncs the file, and a link you open from an entry goes to your browser. Two permissions are granted at install: biometric unlock and hiding other apps' overlays. The camera is asked for only when you tap Scan QR code to set up a one-time code; frames are decoded in memory. `aapt2 dump permissions` also lists org.onekash.kashpass.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION, which AndroidX defines so that only KashPass can send to its own receivers.
 
 ## Checked saves
 
@@ -28,9 +28,12 @@ Edits follow KeePass 2's rules: the old version goes to the entry's history, and
 ## What it does
 
 - Opens KDBX 4.0 and 4.1 vaults with a password, a key file, or both: AES-256 or ChaCha20, with AES-KDF, Argon2d or Argon2id.
-- Lists entries A to Z, filters by group, and searches titles, user names, group names, URLs, notes, tags and custom fields, never passwords or protected fields.
+- Lists entries A to Z, with a menu of One-time codes, Expired and every group, and searches titles, user names, group names, URLs, notes, tags and custom fields, never passwords or protected fields.
 - Reveals and copies any field. A copy is marked sensitive and cleared after 30 seconds.
-- Adds, edits and deletes entries.
+- Shows one-time codes (TOTP), hidden until you tap the eye. Sets them up from a QR code (camera or image) or a typed key.
+- Adds, edits and deletes entries, moves them between groups, makes new groups and adds tags.
+- Generates passwords from words or random characters.
+- Shows an entry's previous passwords.
 - Unlocks with a fingerprint or face once you turn it on (Class 3 biometrics only).
 - Locks when the screen turns off, one minute after you leave, or on Lock.
 
@@ -49,7 +52,7 @@ https://kashpass.onekash.org/check/ shows how to check the permissions, the sign
 
 ## What it doesn't do
 
-No autofill, sync servers, vault creation, KDBX 3, opening attachments or TOTP codes. Create vaults in KeePass 2.
+No autofill, sync servers, vault creation, KDBX 3, opening attachments, HOTP or Steam codes. Create vaults in KeePass 2.
 
 ## Requirements
 

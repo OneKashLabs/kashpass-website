@@ -36,13 +36,15 @@ export default function Check(): ReactNode {
             <code>
               {`uses-permission: name='android.permission.HIDE_OVERLAY_WINDOWS'
 uses-permission: name='android.permission.USE_BIOMETRIC'
+uses-permission: name='android.permission.CAMERA'
 permission: org.onekash.kashpass.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
 uses-permission: name='org.onekash.kashpass.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION'`}
             </code>
           </pre>
           <p>
             <code>USE_BIOMETRIC</code> is for fingerprint or face unlock and <code>HIDE_OVERLAY_WINDOWS</code>{' '}
-            hides other apps’ overlays. AndroidX defines <code>DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION</code>{' '}
+            hides other apps’ overlays. <code>CAMERA</code> is for scanning a one-time code’s QR code; KashPass
+            asks for it when you tap Scan QR code. AndroidX defines <code>DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION</code>{' '}
             so that only KashPass can send to its own receivers. A{' '}
             <Link href={PERMISSION_TEST}>test</Link> runs before each release build and fails if the app requests
             any other permission.
