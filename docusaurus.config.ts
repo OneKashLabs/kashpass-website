@@ -92,7 +92,6 @@ const config: Config = {
         // The home page is not this link's page, so it never shows as the current one.
         {to: '/#get', label: 'Get KashPass', position: 'left', activeBaseRegex: '^$'},
         {to: '/beta/', label: 'Join the Google Play beta', position: 'left'},
-        {to: '/check/', label: 'Check it yourself', position: 'left'},
         {href: 'https://onekash.org/donate/', label: 'Support our work', position: 'right'},
         {href: 'https://github.com/OneKashLabs/KashPass', label: 'Source', position: 'right'},
       ],
