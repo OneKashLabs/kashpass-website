@@ -28,7 +28,7 @@ Edits follow KeePass 2's rules: the old version goes to the entry's history, and
 ## What it does
 
 - Opens KDBX 4.0 and 4.1 vaults with a password, a key file, or both: AES-256 or ChaCha20, with AES-KDF, Argon2d or Argon2id.
-- Lists entries A to Z, with a menu of One-time codes, Expired and every group, and searches titles, user names, group names, URLs, notes, tags and custom fields, never passwords or protected fields.
+- Lists entries A to Z, with a menu of One-time codes, Expired and every group, and searches titles, user names, group names, URLs, notes, tags and custom fields. Passwords and protected fields aren't searched.
 - Reveals and copies any field. A copy is marked sensitive and cleared after 30 seconds.
 - Shows one-time codes (TOTP), hidden until you tap the eye. Sets them up from a QR code (camera or image) or a typed key.
 - Adds, edits and deletes entries, moves them between groups, makes new groups and adds tags.
