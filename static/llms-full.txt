@@ -28,20 +28,23 @@ Edits follow KeePass 2's rules: the old version goes to the entry's history, and
 ## What it does
 
 - Opens KDBX 4.0 and 4.1 vaults with a password, a key file, or both: AES-256 or ChaCha20, with AES-KDF, Argon2d or Argon2id.
+- Keeps up to three vaults, one unlocked at a time. Switch on the lock screen or in Settings. Swiping a vault off the list deletes its backups on the phone, never the vault file.
 - Lists entries A to Z, with a menu of One-time codes, Expired and every group, and searches titles, user names, group names, URLs, notes, tags and custom fields. Passwords and protected fields aren't searched.
 - Reveals and copies any field. A copy is marked sensitive and cleared after 30 seconds.
 - Shows one-time codes (TOTP), hidden until you tap the eye. Sets them up from a QR code (camera or image) or a typed key.
 - Adds, edits and deletes entries, moves them between groups, makes new groups and adds tags.
 - Generates passwords from words or random characters.
 - Shows an entry's previous passwords.
+- Opens text attachments up to 1 MB, such as recovery codes and keys, and copies them.
 - Unlocks with a fingerprint or face once you turn it on (Class 3 biometrics only).
 - Locks when the screen turns off, one minute after you leave, or on Lock.
 
 ## Protections
 
-- Refuses unsafe key-derivation settings, and a file whose settings are weaker than when it last opened, a sign someone replaced it.
+- Refuses unsafe key-derivation settings, and a file whose settings are weaker than when it last opened.
 - Never writes decrypted entries, passwords or key files to disk or logs.
 - Blocks screenshots, screen recording and other apps' overlays. Autofill is off.
+- On Android 14 and later, hides its screens from accessibility services not declared as accessibility tools. Any accessibility service can read the field you are typing in.
 
 ## Check it yourself
 
@@ -52,12 +55,12 @@ https://kashpass.onekash.org/check/ shows how to check the permissions, the sign
 
 ## What it doesn't do
 
-- Autofill.
+- Fill passwords in other apps (autofill).
 - Sync with WebDAV or other servers. KashPass has no internet access.
 - Create vaults. Use KeePass 2 for that.
 - Open KDBX 3 vaults.
-- Open attachments. They are kept when you save.
-- Counter-based (HOTP) and Steam codes.
+- Open attachments other than text, such as photos and PDFs. They are kept when you save.
+- Show counter-based (HOTP) or Steam codes.
 
 ## Requirements
 

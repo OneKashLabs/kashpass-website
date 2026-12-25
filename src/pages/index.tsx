@@ -21,7 +21,7 @@ const SHOTS: Shot[] = [
     img: '/img/app/entry_sheet.webp',
     alt: 'An entry with a one-time code, its countdown and copy buttons',
     title: 'Copy',
-    caption: 'Passwords, one-time codes and any other field. The copy clears after 30 seconds.',
+    caption: 'Passwords, one-time codes, text attachments and any other field. The copy clears after 30 seconds.',
   },
   {
     img: '/img/app/menu.webp',
@@ -107,9 +107,11 @@ type Tile = {title: string; body: string};
 
 const TILES: Tile[] = [
   {title: 'Unlock with your fingerprint', body: 'Or your face, where the phone’s face unlock is Class 3. KashPass offers it after you type your password.'},
+  {title: 'Keep up to three vaults', body: 'One is unlocked at a time. Switch on the lock screen or in Settings.'},
   {title: 'Use a key file', body: 'With your password, or on its own.'},
   {title: 'Locks by itself', body: 'When the screen turns off, and one minute after you leave the app.'},
   {title: 'No screenshots or screen recording', body: 'Other apps’ overlays are hidden while KashPass is open.'},
+  {title: 'Hidden from automation apps', body: 'On Android 14 and later, KashPass hides its screens from services not declared as accessibility tools. The field you type in stays readable to them.'},
 ];
 
 function Hero(): ReactNode {

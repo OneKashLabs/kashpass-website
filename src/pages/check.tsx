@@ -110,8 +110,9 @@ diff -r release built && echo same`}
           <Heading as="h2">Threat model</Heading>
           <p>
             The <Link href={THREATS}>threat model</Link> lists each threat, what KashPass does about it, and the
-            risks it accepts. Out of scope: root, malware with accessibility or device-admin access,
-            memory forensics, a compromised computer running KeePass 2, the storage service’s own security, and
+            risks it accepts. Out of scope: root, malware with device-admin access, apps with
+            accessibility access on Android 12 and 13 or falsely declared as accessibility tools, memory
+            forensics, a compromised computer running KeePass 2, the storage service’s own security, and
             a weak master password.
           </p>
 
