@@ -21,13 +21,19 @@ const SHOTS: Shot[] = [
     img: '/img/app/entry_sheet.webp',
     alt: 'An entry with a one-time code, its countdown and copy buttons',
     title: 'Copy',
-    caption: 'Passwords, one-time codes, text attachments and any other field. The copy clears after 30 seconds.',
+    caption: 'Passwords, one-time codes and any other field. The copy clears after 30 seconds.',
   },
   {
     img: '/img/app/menu.webp',
     alt: 'The menu in the title: All entries, One-time codes, Expired and the groups, each with its number of entries',
     title: 'Browse groups',
     caption: 'Every group in one menu, with One-time codes and Expired.',
+  },
+  {
+    img: '/img/app/vaults.webp',
+    alt: 'The Switch vault list with three vaults: Passwords, Family and Work',
+    title: 'Switch vaults',
+    caption: 'Keep up to three. Swipe one to remove it.',
   },
   {
     img: '/img/app/setup_code.webp',
@@ -42,6 +48,12 @@ const SHOTS: Shot[] = [
     caption: 'Codes stay hidden until you tap the eye.',
   },
   {
+    img: '/img/app/attachment.webp',
+    alt: 'A text attachment, recovery-codes.txt, with a copy button',
+    title: 'Open text attachments',
+    caption: 'Recovery codes, keys and notes, up to 1\u00a0MB.',
+  },
+  {
     img: '/img/app/previous.webp',
     alt: 'An entry with its two previous passwords and the dates they were replaced',
     title: 'Previous passwords',
@@ -50,14 +62,8 @@ const SHOTS: Shot[] = [
   {
     img: '/img/app/generate.webp',
     alt: 'The editor with a password of four words and the generator options open',
-    title: 'Generate from words',
-    caption: '3 to 10 words, with capitals and a number.',
-  },
-  {
-    img: '/img/app/characters.webp',
-    alt: 'The editor with a password of 20 random characters and the generator options open',
-    title: 'Or from characters',
-    caption: '8 to 64 characters, without look-alikes if you choose.',
+    title: 'Generate passwords',
+    caption: '3 to 10 words, or 8 to 64 random characters.',
   },
   {
     img: '/img/app/tags.webp',
@@ -88,12 +94,6 @@ const SHOTS: Shot[] = [
     alt: 'The entry list in the dark theme',
     title: 'Dark theme',
     caption: 'Follows your phone’s setting.',
-  },
-  {
-    img: '/img/app/settings.webp',
-    alt: 'Settings: Lock vault, Biometric unlock, Vault backups, Open another vault and About KashPass',
-    title: 'Settings',
-    caption: 'Lock, biometric unlock and backups.',
   },
   {
     img: '/img/app/about.webp',
