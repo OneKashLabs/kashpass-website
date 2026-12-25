@@ -45,7 +45,7 @@ const SHOTS: Shot[] = [
     img: '/img/app/codes.webp',
     alt: 'The three entries that have a one-time code',
     title: 'List your one-time codes',
-    caption: 'Codes stay hidden until you tap the eye.',
+    caption: 'Codes are hidden until you tap the eye icon.',
   },
   {
     img: '/img/app/attachment.webp',
@@ -57,7 +57,7 @@ const SHOTS: Shot[] = [
     img: '/img/app/previous.webp',
     alt: 'An entry with its two previous passwords and the dates they were replaced',
     title: 'Previous passwords',
-    caption: 'Each stays hidden until you tap its eye.',
+    caption: 'Hidden until you tap the eye icon.',
   },
   {
     img: '/img/app/generate.webp',
@@ -106,12 +106,12 @@ const SHOTS: Shot[] = [
 type Tile = {title: string; body: string};
 
 const TILES: Tile[] = [
-  {title: 'Unlock with your fingerprint', body: 'Or your face, where the phone’s face unlock is Class 3. KashPass offers it after you type your password.'},
+  {title: 'Unlock with your fingerprint', body: 'Or your face, if your phone’s face unlock is Class 3, Android’s strongest level. KashPass offers it after you type your password.'},
   {title: 'Keep up to three vaults', body: 'One is unlocked at a time. Switch on the lock screen or in Settings.'},
   {title: 'Use a key file', body: 'With your password, or on its own.'},
   {title: 'Locks by itself', body: 'When the screen turns off, and one minute after you leave the app.'},
   {title: 'No screenshots or screen recording', body: 'Other apps’ overlays are hidden while KashPass is open.'},
-  {title: 'Hidden from automation apps', body: 'On Android 14 and later, KashPass hides its screens from services not declared as accessibility tools. The field you type in stays readable to them.'},
+  {title: 'Keeps other apps from reading the screen', body: 'On Android 14 and later, only apps declared as accessibility tools can read KashPass’s screens. Any app with accessibility access can still read the text field you’re typing in.'},
 ];
 
 function Hero(): ReactNode {
@@ -162,7 +162,7 @@ function Privacy(): ReactNode {
     <section className="kp-privacy">
       <div className="container">
         <Heading as="h2">No internet permission.</Heading>
-        <p>Android refuses KashPass any network connection. No accounts, analytics, ads or crash reporting.</p>
+        <p>Android blocks KashPass from opening network connections. No accounts, analytics, ads or crash reporting.</p>
         <Link href={PRIVACY}>Privacy policy</Link>
         <span aria-hidden="true"> · </span>
         <Link to="/check/">Check it yourself</Link>
@@ -310,7 +310,7 @@ function Get(): ReactNode {
         <p className="kp-cert">
           Signing certificate SHA-256 of the GitHub APK:
           <code>{CERT}</code>
-          Google Play installs carry Google Play’s certificate, so switching between the two means uninstalling
+          The Google Play version has a different certificate. To switch from one to the other, uninstall KashPass
           first.
         </p>
         <p className="kp-requires">

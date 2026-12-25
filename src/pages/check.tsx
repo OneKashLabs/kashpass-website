@@ -25,7 +25,7 @@ export default function Check(): ReactNode {
         <div className="container kp-notes">
           <Heading as="h2">No internet access</Heading>
           <p>
-            KashPass doesn’t request Android’s internet permission, so Android refuses it network connections.
+            KashPass doesn’t request Android’s internet permission, so Android blocks its network connections.
             List what an APK from <Link href={RELEASES}>GitHub Releases</Link> requests with <code>aapt2</code>{' '}
             from the Android SDK build tools:
           </p>
@@ -60,7 +60,7 @@ uses-permission: name='org.onekash.kashpass.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMIS
           </pre>
           <p>
             On a phone, <Link href="https://github.com/soupslurpr/AppVerifier">AppVerifier</Link> shows the same
-            digest for KashPass installed from GitHub. A Google Play install carries Google Play’s certificate.
+            digest for KashPass installed from GitHub. The Google Play version has Google Play’s certificate.
           </p>
 
           <Heading as="h2">The APK is built from the published source</Heading>
@@ -76,7 +76,7 @@ cd KashPass
             </code>
           </pre>
           <p>
-            The APK it builds holds the same files as the release APK, byte for byte; only the signature
+            The APK it builds contains the same files as the release APK, byte for byte; only the signature
             differs. Copy the release APK into the KashPass folder, then:
           </p>
           <pre>
@@ -104,7 +104,7 @@ diff -r release built && echo same`}
             KashPass reads and writes KDBX with its own code. AES, SHA-1, SHA-256, SHA-512, compression
             and random numbers come from Android. The primitives KashPass implements are tested against published test vectors (RFCs,
             eSTREAM, the Argon2 reference implementation) and against vaults KeePass 2 wrote. <Link href={DESIGN}>The security design</Link>{' '}
-            says why the code is its own and lists each test.
+            explains why KashPass uses its own code and lists each test.
           </p>
 
           <Heading as="h2">Threat model</Heading>
